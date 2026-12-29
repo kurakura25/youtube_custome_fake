@@ -30,5 +30,13 @@ Dán prompt đã tinh chỉnh vào AI Studio.
 Cho AI Studio sinh mã nguồn ứng dụng và file README.md giới thiệu dự án và tác giả.
 
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/13dcf264-e527-4bef-924a-ed8daab62bcc" />
+Đăng nhập tài khoản
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb1c4d2f-719c-481d-8095-01bfdd23ac5c" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/9bddcbd2-9f99-48d6-b703-93be0c378c17" />
+
+Tạo repo và kết nối
+
 
 Push mã nguồn lên GitHub.
